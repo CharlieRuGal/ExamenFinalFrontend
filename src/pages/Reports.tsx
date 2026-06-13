@@ -14,7 +14,7 @@ export default function Reports() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("https://localhost:7098/api/Fraud")
+    fetch("https://examenfinalbackend-production-6060.up.railway.app/api/Fraud")
       .then((response) => response.json())
       .then((data) => {
         setReports(data);

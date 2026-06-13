@@ -20,7 +20,7 @@ export default function ReportFraud() {
     setMessage("Enviando reporte...");
 
     try {
-      const response = await fetch("https://localhost:7098/api/Fraud", {
+      const response = await fetch("https://examenfinalbackend-production-6060.up.railway.app/api/Fraud", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ impostorDetails, contactInfo, comments }),
